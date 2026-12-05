@@ -2,7 +2,6 @@
 layout: page
 title: DPS with Cauchy noise
 description: Diffusion Posterior Sampling, re-implemented and extended to heavy-tailed (Cauchy) measurement noise.
-img: assets/img/projects/dps_cauchy_rec.png
 importance: 1
 ---
 
